@@ -1,2 +1,2 @@
 # Comment-preserving TOML edits; configure never installs dependencies itself.
-tomlkit==0.15.1
+tomlkit==0.15.3
